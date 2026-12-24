@@ -1,0 +1,762 @@
+{
+  "volume": {
+    "number": 19,
+    "repo": "engineering-mysteries-archive-19",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-19.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-Archive-19.zip",
+    "zip_sha256": "5c3136012f00fbeda2c6b43aeab4c7acb32a61cfd9617ccaa16f5d4114b8dbd3",
+    "zip_bytes": 310895210,
+    "source_bytes": 310844056,
+    "release_bytes": 617072620,
+    "files": 57,
+    "episodes": [
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ]
+  },
+  "episodes": [
+    {
+      "number": 205,
+      "title": "What Makes Your Toaster Pop Up?",
+      "description": "Actual slow-motion toast pop footage, real heating elements and original diagrams explain the stored spring energy and timed electromagnet latch.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33027682,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-205-Captions.srt",
+          "role": "captions",
+          "size": 2774,
+          "sha256": "313fcac0e41f5126391a025b6bf0f0e84456393363adfa1431d734a074bddec8",
+          "episode": 205,
+          "zip_path": "205/Engineering-Mysteries-205-Captions.srt",
+          "url": "media/205/Engineering-Mysteries-205-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-205-Credits.txt",
+          "role": "credits",
+          "size": 1808,
+          "sha256": "d010b8a1d89955d6726a47ba5af1dd2cca630ffd5105addea6cbfaa10218b4c0",
+          "episode": 205,
+          "zip_path": "205/Engineering-Mysteries-205-Credits.txt",
+          "url": "media/205/Engineering-Mysteries-205-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-205-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 228674,
+          "sha256": "7dca6add8facbde81b2dc05009fee6e3208ad5294a4499cb9e7fed9821cf2122",
+          "episode": 205,
+          "zip_path": "205/Engineering-Mysteries-205-Thumbnail.jpg",
+          "url": "media/205/Engineering-Mysteries-205-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-205-What-Makes-a-Toaster-Pop-Up.mp4",
+          "role": "video",
+          "size": 32792544,
+          "sha256": "eae657f5a64a60e0a68ae10a7dc643a0168152e5d57b989badaa41b117c35924",
+          "episode": 205,
+          "zip_path": "205/Engineering-Mysteries-205-What-Makes-a-Toaster-Pop-Up.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-205-What-Makes-a-Toaster-Pop-Up.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-205-YouTube.txt",
+          "role": "youtube",
+          "size": 1882,
+          "sha256": "38567ae59b483de08102bd308a04109f854dbcbdedae5c46efe07784ccd12275",
+          "episode": 205,
+          "zip_path": "205/Engineering-Mysteries-205-YouTube.txt",
+          "url": "media/205/Engineering-Mysteries-205-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-205-What-Makes-a-Toaster-Pop-Up.mp4",
+      "sha256": "eae657f5a64a60e0a68ae10a7dc643a0168152e5d57b989badaa41b117c35924",
+      "bytes": 32792544,
+      "thumbnail": "media/205/Engineering-Mysteries-205-Thumbnail.jpg"
+    },
+    {
+      "number": 206,
+      "title": "How Does Soft Talc Rock Become Industrial Powder?",
+      "description": "Genuine Luzenac talc specimens, Trimouns talc quarry and ore supply to the processing plant, with actual microscopy of talc powder and talc-filled polypropylene from open research. Original diagrams explain the physical transformation and industrial uses. No health claims or exact milling factory footage.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17632330,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-206-Captions.srt",
+          "role": "captions",
+          "size": 2875,
+          "sha256": "686221a363432f4e4e1867ccc66b45f19ae18624c333ac158006079ae91309b8",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-Captions.srt",
+          "url": "media/206/Engineering-Mysteries-206-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-206-Credits.txt",
+          "role": "credits",
+          "size": 1803,
+          "sha256": "2eb8f664d9d708d15d2640aef07c66b7811fda81fdba2c143e4b030e0d719828",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-Credits.txt",
+          "url": "media/206/Engineering-Mysteries-206-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-206-How-Soft-Talc-Rock-Becomes-Industrial-Powder.mp4",
+          "role": "video",
+          "size": 17033976,
+          "sha256": "037963ebec5a9ed2fbe814bb164bdd896bf6406c5d25c150805a0a93d4367f4a",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-How-Soft-Talc-Rock-Becomes-Industrial-Powder.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-206-How-Soft-Talc-Rock-Becomes-Industrial-Powder.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-206-Narration.txt",
+          "role": "narration",
+          "size": 1920,
+          "sha256": "79096e0088b36284f7187dd33fec1ace373015cd16fef988bd27fd5402f09f97",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-Narration.txt",
+          "url": "media/206/Engineering-Mysteries-206-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-206-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 590010,
+          "sha256": "6a98da4bf8b8627e9558ee654c8347c2b030e750700d862a5a0e4ac9730331e4",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-Thumbnail.jpg",
+          "url": "media/206/Engineering-Mysteries-206-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-206-YouTube.txt",
+          "role": "youtube",
+          "size": 1746,
+          "sha256": "01adcc49b47eca098194bd479c05b8a2c7e0f19067440e90313d8d4bc814a158",
+          "episode": 206,
+          "zip_path": "206/Engineering-Mysteries-206-YouTube.txt",
+          "url": "media/206/Engineering-Mysteries-206-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-206-How-Soft-Talc-Rock-Becomes-Industrial-Powder.mp4",
+      "sha256": "037963ebec5a9ed2fbe814bb164bdd896bf6406c5d25c150805a0a93d4367f4a",
+      "bytes": 17033976,
+      "thumbnail": "media/206/Engineering-Mysteries-206-Thumbnail.jpg"
+    },
+    {
+      "number": 207,
+      "title": "How Tennis Balls Get Their Bounce",
+      "description": "A tennis ball is far more than fuzzy cloth. Authentic Dunlop manufacturing exhibits, real cut-open tennis ball photos, actual tennis ball footage and diagrams explain the rubber core, pressurisation, felt assembly and rebound.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15994388,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Captions.srt",
+          "role": "captions",
+          "size": 3058,
+          "sha256": "6d3145ff815c3098b5237a25667c659334277eb892b739fca72430bf58bbb074",
+          "episode": 207,
+          "zip_path": "207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Captions.srt",
+          "url": "media/207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Credits.txt",
+          "role": "credits",
+          "size": 1956,
+          "sha256": "2e110b9f2dda4a57de676a22ae3d1494e168e195d3c73e3e3f6ab44215ade32e",
+          "episode": 207,
+          "zip_path": "207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Credits.txt",
+          "url": "media/207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 403442,
+          "sha256": "76b60375c3b98504b18c6894e3674f502f6d80cc03ae10472117fdf0a2045cb8",
+          "episode": 207,
+          "zip_path": "207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Thumbnail.jpg",
+          "url": "media/207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-YouTube.txt",
+          "role": "youtube",
+          "size": 2304,
+          "sha256": "5212f63b50a9a64ec198bb06800272e4e06f67b4b9f2d85ae29c9d4ce678a630",
+          "episode": 207,
+          "zip_path": "207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-YouTube.txt",
+          "url": "media/207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce.mp4",
+          "role": "video",
+          "size": 15583628,
+          "sha256": "3cb1bb39540ba8774905218ae1f95a7c54b2feb9c79b113af76600ad95b11045",
+          "episode": 207,
+          "zip_path": "207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce.mp4",
+      "sha256": "3cb1bb39540ba8774905218ae1f95a7c54b2feb9c79b113af76600ad95b11045",
+      "bytes": 15583628,
+      "thumbnail": "media/207/Engineering-Mysteries-207-How-Tennis-Balls-Get-Their-Bounce-Thumbnail.jpg"
+    },
+    {
+      "number": 208,
+      "title": "How China Clay Is Cleaned for Everyday Products",
+      "description": "Learn how kaolin-rich clay is mined, washed and graded into useful industrial materials. See real kaolin samples, quarries, historic equipment and everyday applications.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39496038,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-208-Captions.srt",
+          "role": "captions",
+          "size": 2812,
+          "sha256": "911155b0e6095fa4f36855726ffaf964d4b9fff97b1ee3c8c82380b5266ebf40",
+          "episode": 208,
+          "zip_path": "208/Engineering-Mysteries-208-Captions.srt",
+          "url": "media/208/Engineering-Mysteries-208-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-208-Credits.txt",
+          "role": "credits",
+          "size": 5151,
+          "sha256": "9211674b74a24dbc5ebd5d1c0c32242a9607d8ad1e277ec39ef386068040c81c",
+          "episode": 208,
+          "zip_path": "208/Engineering-Mysteries-208-Credits.txt",
+          "url": "media/208/Engineering-Mysteries-208-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-208-How-China-Clay-Is-Cleaned.mp4",
+          "role": "video",
+          "size": 39224903,
+          "sha256": "92cdaded6802a6323d938bf9cae9f889e4d9a86c559b64efd8d90149fb8fc985",
+          "episode": 208,
+          "zip_path": "208/Engineering-Mysteries-208-How-China-Clay-Is-Cleaned.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-208-How-China-Clay-Is-Cleaned.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-208-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 258264,
+          "sha256": "76e26fe9b675077534a02b7d92efbcc6e366844ff6e1b1501bd857f468c41f4a",
+          "episode": 208,
+          "zip_path": "208/Engineering-Mysteries-208-Thumbnail.jpg",
+          "url": "media/208/Engineering-Mysteries-208-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-208-YouTube.txt",
+          "role": "youtube",
+          "size": 4908,
+          "sha256": "082461f1c4b0fe93bd0ad6f4ab50e8288ec42cf8c6099b8e1485092eaf9b60eb",
+          "episode": 208,
+          "zip_path": "208/Engineering-Mysteries-208-YouTube.txt",
+          "url": "media/208/Engineering-Mysteries-208-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-208-How-China-Clay-Is-Cleaned.mp4",
+      "sha256": "92cdaded6802a6323d938bf9cae9f889e4d9a86c559b64efd8d90149fb8fc985",
+      "bytes": 39224903,
+      "thumbnail": "media/208/Engineering-Mysteries-208-Thumbnail.jpg"
+    },
+    {
+      "number": 209,
+      "title": "How Feather Shuttlecocks Are Made",
+      "description": "Natural feather selection, trimming, insertion and binding form a precisely balanced badminton shuttlecock.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14796969,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-209-Captions.srt",
+          "role": "captions",
+          "size": 3101,
+          "sha256": "78b03e71126f2335d96c6644769feaac9205daa9f19ec2be18143302157e8e81",
+          "episode": 209,
+          "zip_path": "209/Engineering-Mysteries-209-Captions.srt",
+          "url": "media/209/Engineering-Mysteries-209-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-209-Credits.txt",
+          "role": "credits",
+          "size": 3076,
+          "sha256": "1382c98879ac5d5ffd4bb69ac9da39ebbf3ef8b9425394ff64c2e015fde77433",
+          "episode": 209,
+          "zip_path": "209/Engineering-Mysteries-209-Credits.txt",
+          "url": "media/209/Engineering-Mysteries-209-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-209-How-Feather-Shuttlecocks-Are-Made.mp4",
+          "role": "video",
+          "size": 14500055,
+          "sha256": "9f68ab5c91448057abc049988d36124673da1a6f1f3bac68f3803465893a7a59",
+          "episode": 209,
+          "zip_path": "209/Engineering-Mysteries-209-How-Feather-Shuttlecocks-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-209-How-Feather-Shuttlecocks-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-209-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 288818,
+          "sha256": "40d161d8fd89b27c430c5c64fec1faee4e34403272dd88341c34441b59820e9b",
+          "episode": 209,
+          "zip_path": "209/Engineering-Mysteries-209-Thumbnail.jpg",
+          "url": "media/209/Engineering-Mysteries-209-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-209-YouTube.txt",
+          "role": "youtube",
+          "size": 1919,
+          "sha256": "26bea57cd362894bbd2351aff3530f722e0d6da9aedcd4d73231dd8a9f3cbcd6",
+          "episode": 209,
+          "zip_path": "209/Engineering-Mysteries-209-YouTube.txt",
+          "url": "media/209/Engineering-Mysteries-209-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-209-How-Feather-Shuttlecocks-Are-Made.mp4",
+      "sha256": "9f68ab5c91448057abc049988d36124673da1a6f1f3bac68f3803465893a7a59",
+      "bytes": 14500055,
+      "thumbnail": "media/209/Engineering-Mysteries-209-Thumbnail.jpg"
+    },
+    {
+      "number": 210,
+      "title": "How Does a Rice Cooker Know When to Switch to Warm?",
+      "description": "Authentic conventional rice cooker views and clearly labeled rice cooking footage accompany original diagrams of temperature rise, Curie-point magnetic attraction and automatic mode change.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22470589,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-210-Captions.srt",
+          "role": "captions",
+          "size": 2688,
+          "sha256": "5ef3b7fa69dc78b40678575b6818b74822cb18591b8bbd6d0ae8fa80772461ab",
+          "episode": 210,
+          "zip_path": "210/Engineering-Mysteries-210-Captions.srt",
+          "url": "media/210/Engineering-Mysteries-210-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-210-Credits.txt",
+          "role": "credits",
+          "size": 1427,
+          "sha256": "4d0f17400c174fcaba81e447fe01138ba1c16bd846a0fc56c38b5f15b26c636e",
+          "episode": 210,
+          "zip_path": "210/Engineering-Mysteries-210-Credits.txt",
+          "url": "media/210/Engineering-Mysteries-210-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-210-How-Rice-Cookers-Know-When-to-Switch.mp4",
+          "role": "video",
+          "size": 22117025,
+          "sha256": "7c4d0c38f17421684af89886fb6298ba897f3d16c1a7570f98d3be491950f6d4",
+          "episode": 210,
+          "zip_path": "210/Engineering-Mysteries-210-How-Rice-Cookers-Know-When-to-Switch.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-210-How-Rice-Cookers-Know-When-to-Switch.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-210-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 347685,
+          "sha256": "0e8c09448857cf2994c108e7f5f30e0cf19c2da90daa0920a906e5d9df66e4dd",
+          "episode": 210,
+          "zip_path": "210/Engineering-Mysteries-210-Thumbnail.jpg",
+          "url": "media/210/Engineering-Mysteries-210-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-210-YouTube.txt",
+          "role": "youtube",
+          "size": 1764,
+          "sha256": "750747d391fa8993825fa44aac93272285a81daf6a794b5fa2f1ecdf257fd3a0",
+          "episode": 210,
+          "zip_path": "210/Engineering-Mysteries-210-YouTube.txt",
+          "url": "media/210/Engineering-Mysteries-210-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-210-How-Rice-Cookers-Know-When-to-Switch.mp4",
+      "sha256": "7c4d0c38f17421684af89886fb6298ba897f3d16c1a7570f98d3be491950f6d4",
+      "bytes": 22117025,
+      "thumbnail": "media/210/Engineering-Mysteries-210-Thumbnail.jpg"
+    },
+    {
+      "number": 211,
+      "title": "How Table Tennis Balls Are Made",
+      "description": "From formulated polymer to the precision hollow shell, shown with genuine ball interior and historical examples.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11415553,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-211-Captions.srt",
+          "role": "captions",
+          "size": 3077,
+          "sha256": "56269902da036d1904638a9314cdf55586f07f7f31f57b039439d2c3dc020518",
+          "episode": 211,
+          "zip_path": "211/Engineering-Mysteries-211-Captions.srt",
+          "url": "media/211/Engineering-Mysteries-211-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-211-Credits.txt",
+          "role": "credits",
+          "size": 2807,
+          "sha256": "83673b6c30e2b1ce62c58f1785abc89b467b08fe0949157f150e374042bde6b5",
+          "episode": 211,
+          "zip_path": "211/Engineering-Mysteries-211-Credits.txt",
+          "url": "media/211/Engineering-Mysteries-211-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-211-How-Table-Tennis-Balls-Are-Made.mp4",
+          "role": "video",
+          "size": 11193289,
+          "sha256": "c5e02a5f98402c46242a2b1f4194eadcd830f4d66e925f6021fc5082f2121142",
+          "episode": 211,
+          "zip_path": "211/Engineering-Mysteries-211-How-Table-Tennis-Balls-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-211-How-Table-Tennis-Balls-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-211-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 214612,
+          "sha256": "40e8a01b0ef73493ca7436180630d6f600c8f1edb7ce3745f3adcafae5f45ae3",
+          "episode": 211,
+          "zip_path": "211/Engineering-Mysteries-211-Thumbnail.jpg",
+          "url": "media/211/Engineering-Mysteries-211-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-211-YouTube.txt",
+          "role": "youtube",
+          "size": 1768,
+          "sha256": "8330bef3059487803c15618dde4665e9230fcaa0efe44fb2ab9fa3c5cad20a38",
+          "episode": 211,
+          "zip_path": "211/Engineering-Mysteries-211-YouTube.txt",
+          "url": "media/211/Engineering-Mysteries-211-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-211-How-Table-Tennis-Balls-Are-Made.mp4",
+      "sha256": "c5e02a5f98402c46242a2b1f4194eadcd830f4d66e925f6021fc5082f2121142",
+      "bytes": 11193289,
+      "thumbnail": "media/211/Engineering-Mysteries-211-Thumbnail.jpg"
+    },
+    {
+      "number": 212,
+      "title": "How Hollow Bamboo Becomes Solid Boards",
+      "description": "See genuine bamboo harvesting and cutting footage, real engineered bamboo product samples and Ethiopian innovation research. Understand how strips become bonded laminated boards.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 43452048,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-212-Captions.srt",
+          "role": "captions",
+          "size": 2890,
+          "sha256": "1dc910adb31b8c4c4de56419c2720a042a7a73b608f7472880828068cf9ddb15",
+          "episode": 212,
+          "zip_path": "212/Engineering-Mysteries-212-Captions.srt",
+          "url": "media/212/Engineering-Mysteries-212-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-212-Credits.txt",
+          "role": "credits",
+          "size": 4900,
+          "sha256": "6ea540424355b0921fe71b164f04bcf6beddce5e5fcac36c5d17662b217df459",
+          "episode": 212,
+          "zip_path": "212/Engineering-Mysteries-212-Credits.txt",
+          "url": "media/212/Engineering-Mysteries-212-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-212-How-Hollow-Bamboo-Becomes-Solid-Boards.mp4",
+          "role": "video",
+          "size": 42781235,
+          "sha256": "1c60c305da44cbaa83a361b0f069189aa56aa075f5cbf02b992d481a055aa68a",
+          "episode": 212,
+          "zip_path": "212/Engineering-Mysteries-212-How-Hollow-Bamboo-Becomes-Solid-Boards.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-212-How-Hollow-Bamboo-Becomes-Solid-Boards.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-212-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 658357,
+          "sha256": "4b1fc80675c736d44e88f333e529e733a2fc2886e820c1f19a5698a877833be0",
+          "episode": 212,
+          "zip_path": "212/Engineering-Mysteries-212-Thumbnail.jpg",
+          "url": "media/212/Engineering-Mysteries-212-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-212-YouTube.txt",
+          "role": "youtube",
+          "size": 4666,
+          "sha256": "9621bcbcb830b4a8ad33ef4e35339a78d65feedaf47793644c913c45c1908954",
+          "episode": 212,
+          "zip_path": "212/Engineering-Mysteries-212-YouTube.txt",
+          "url": "media/212/Engineering-Mysteries-212-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-212-How-Hollow-Bamboo-Becomes-Solid-Boards.mp4",
+      "sha256": "1c60c305da44cbaa83a361b0f069189aa56aa075f5cbf02b992d481a055aa68a",
+      "bytes": 42781235,
+      "thumbnail": "media/212/Engineering-Mysteries-212-Thumbnail.jpg"
+    },
+    {
+      "number": 213,
+      "title": "How an Electric Kettle Knows When Water Has Boiled",
+      "description": "An electric kettle can detect boiling without a person watching it. Genuine footage shows the light extinguishing as boiling settles; original diagrams and documented switch photographs explain common steam-responsive controls and separate overheat protection.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 53084707,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-213-Captions.srt",
+          "role": "captions",
+          "size": 2955,
+          "sha256": "e63e6e88dc7bdebc7108df428980cb45cb0ddf21b7c15bdadc903e08ab1a160b",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-Captions.srt",
+          "url": "media/213/Engineering-Mysteries-213-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-213-Credits.txt",
+          "role": "credits",
+          "size": 2483,
+          "sha256": "0c0eea365a2af7b19217fe2701cfd72ee02bf5b60462c2bf3b01706abb937df1",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-Credits.txt",
+          "url": "media/213/Engineering-Mysteries-213-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-213-How-Electric-Kettles-Switch-Off-Automatically.mp4",
+          "role": "video",
+          "size": 52532811,
+          "sha256": "2b4c9a149ed6accce8026c2bf38171c0bb1a069047ba5c584d5a81bfab4ba13c",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-How-Electric-Kettles-Switch-Off-Automatically.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-213-How-Electric-Kettles-Switch-Off-Automatically.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-213-Narration.txt",
+          "role": "narration",
+          "size": 1652,
+          "sha256": "ba238a68a30a32bade2a041e85727347bb9d158e204de2f22dca01354ac17f9d",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-Narration.txt",
+          "url": "media/213/Engineering-Mysteries-213-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-213-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 542296,
+          "sha256": "b371fe249fc8271cd9e2486951f80a60bfae15d914a23a585525081d5fc6f242",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-Thumbnail.jpg",
+          "url": "media/213/Engineering-Mysteries-213-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-213-YouTube.txt",
+          "role": "youtube",
+          "size": 2510,
+          "sha256": "a861d6daab68c619d9e3de3e4ee3c4964b5b3f84610ffa4e5a58e6bf9b452ad2",
+          "episode": 213,
+          "zip_path": "213/Engineering-Mysteries-213-YouTube.txt",
+          "url": "media/213/Engineering-Mysteries-213-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-213-How-Electric-Kettles-Switch-Off-Automatically.mp4",
+      "sha256": "2b4c9a149ed6accce8026c2bf38171c0bb1a069047ba5c584d5a81bfab4ba13c",
+      "bytes": 52532811,
+      "thumbnail": "media/213/Engineering-Mysteries-213-Thumbnail.jpg"
+    },
+    {
+      "number": 214,
+      "title": "How Cricket Balls Are Made",
+      "description": "From moulded cork-based centre to stitched leather outer shell, illustrated with real ball seam macro and leatherwork.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12524104,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-214-Captions.srt",
+          "role": "captions",
+          "size": 3004,
+          "sha256": "b13bdc6d4ebff0550bf9d1e04f9e431a103f39162ac712830145dd818276a8ee",
+          "episode": 214,
+          "zip_path": "214/Engineering-Mysteries-214-Captions.srt",
+          "url": "media/214/Engineering-Mysteries-214-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-214-Credits.txt",
+          "role": "credits",
+          "size": 2766,
+          "sha256": "2a236c69e173cabd63aaa857c052f05281b1bd39faa6b12c511c3033993690bb",
+          "episode": 214,
+          "zip_path": "214/Engineering-Mysteries-214-Credits.txt",
+          "url": "media/214/Engineering-Mysteries-214-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-214-How-Cricket-Balls-Are-Made.mp4",
+          "role": "video",
+          "size": 12152109,
+          "sha256": "86a913a445ee65e4a5b3f93bf007104bff41eb5f30a5df1cfc180aaa3a7f9799",
+          "episode": 214,
+          "zip_path": "214/Engineering-Mysteries-214-How-Cricket-Balls-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-214-How-Cricket-Balls-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-214-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 364575,
+          "sha256": "80276d1e0ce9c1b269516fd7d05ec7927a1f591a58b615d686b9a40c3f462162",
+          "episode": 214,
+          "zip_path": "214/Engineering-Mysteries-214-Thumbnail.jpg",
+          "url": "media/214/Engineering-Mysteries-214-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-214-YouTube.txt",
+          "role": "youtube",
+          "size": 1650,
+          "sha256": "28b9f44d5c074d3ac7af00bb2ce7ab401114757a519d9d624b90bf56dc7d6f1d",
+          "episode": 214,
+          "zip_path": "214/Engineering-Mysteries-214-YouTube.txt",
+          "url": "media/214/Engineering-Mysteries-214-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-214-How-Cricket-Balls-Are-Made.mp4",
+      "sha256": "86a913a445ee65e4a5b3f93bf007104bff41eb5f30a5df1cfc180aaa3a7f9799",
+      "bytes": 12152109,
+      "thumbnail": "media/214/Engineering-Mysteries-214-Thumbnail.jpg"
+    },
+    {
+      "number": 215,
+      "title": "How Rattan Becomes Woven Furniture",
+      "description": "Discover real rattan palms, cane structure, handmade rattan furniture in Cameroon and India, traditional Sri Lankan weaving footage, and the engineering of flexible cane.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 46949648,
+      "archive": "engineering-mysteries-archive-19",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-215-Captions.srt",
+          "role": "captions",
+          "size": 2748,
+          "sha256": "0536c39d12f9480d208eee2bb3bb7ae1c75366f5aeac270673773bf442f15911",
+          "episode": 215,
+          "zip_path": "215/Engineering-Mysteries-215-Captions.srt",
+          "url": "media/215/Engineering-Mysteries-215-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-215-Credits.txt",
+          "role": "credits",
+          "size": 4102,
+          "sha256": "b9423a30b5a83cd00ca25579b2ebc4885ac076bf51eb19b0c9b7a2336e59b7f5",
+          "episode": 215,
+          "zip_path": "215/Engineering-Mysteries-215-Credits.txt",
+          "url": "media/215/Engineering-Mysteries-215-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-215-How-Rattan-Becomes-Woven-Furniture.mp4",
+          "role": "video",
+          "size": 46265835,
+          "sha256": "c83480c8db974602b30df7fa5ff8748f488806a115e32af7c32cced127144313",
+          "episode": 215,
+          "zip_path": "215/Engineering-Mysteries-215-How-Rattan-Becomes-Woven-Furniture.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-215-How-Rattan-Becomes-Woven-Furniture.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-215-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 673001,
+          "sha256": "40b12423fa2acd7eb020b2f61a8d938ef545963e5b45538ef3ea474b6a6fe376",
+          "episode": 215,
+          "zip_path": "215/Engineering-Mysteries-215-Thumbnail.jpg",
+          "url": "media/215/Engineering-Mysteries-215-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-215-YouTube.txt",
+          "role": "youtube",
+          "size": 3962,
+          "sha256": "bbe0095a4986e93dff55cb8f3620c2927a89f70b38f9255d946f8a20f9a1c450",
+          "episode": 215,
+          "zip_path": "215/Engineering-Mysteries-215-YouTube.txt",
+          "url": "media/215/Engineering-Mysteries-215-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-215-How-Rattan-Becomes-Woven-Furniture.mp4",
+      "sha256": "c83480c8db974602b30df7fa5ff8748f488806a115e32af7c32cced127144313",
+      "bytes": 46265835,
+      "thumbnail": "media/215/Engineering-Mysteries-215-Thumbnail.jpg"
+    }
+  ]
+}
